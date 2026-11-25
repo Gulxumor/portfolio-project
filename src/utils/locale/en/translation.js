@@ -16,11 +16,7 @@ export const en = {
     copywriter: "Copywriter",
     photographer: "Photographer",
     translator: "Translator",
-    job_desc: `I build the front-end portion of websites and web applications - the
-            part users see and interact with. I create websites and applications
-            using web languages such as HTML, CSS, and JavaScript that allow
-            users to access and interact with the site or app all the time,
-            people think that you're busy.`,
+    job_desc: `Self-taught IT enthusiast with a strong foundation in programming and digital technologies. Passionate about software development, problem-solving, and continuous learning. Eager to apply my skills in remote software and freelance projects, grow professionally, and deliver efficient digital solutions. Highly motivated, adaptable, and ready for new challenges.`,
   },
   about: {
     frontend_dev: "Front-end Developer",
@@ -36,9 +32,9 @@ export const en = {
       age: "Age",
       years: "years",
       address: "Address",
-      fullAddress: "Fergana, Uzbekistan",
+      fullAddress: "Tashkent, Uzbekistan",
       interests: "Interests",
-      interests_desc: "Coding, Learning things",
+      interests_desc: "Coding, chess, learn new things",
       study: "Study",
       study_place: "Webbrain Academy",
       mail: "Mail",

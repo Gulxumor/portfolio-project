@@ -6,7 +6,7 @@ export const styles = {
   sidebar_icons: `text-xl active:text-orange cursor-pointer text-[28px]`,
   socials__Ul: `socials--gap flex py-[8px] items-center text-kulrang_text`,
   socials: `flex justify-center items-center rounded-full bg-black border-white border-2 w-9 h-9 hover:bg-orange`,
-  form__btn: `border-2 border-orange text-orange rounded-md px-4 py-1 hover:bg-orange hover:text-white active:scale-95`,
+  form__btn: `w-full border-2 border-orange text-orange rounded-md px-4 py-1 hover:bg-orange hover:text-white active:scale-95`,
   inputStyle: `peer placeholder-transparent h-10 w-full border-b-2 border-gray-300 text-gray-900 focus:outline-none focus:border-orange`,
   navbar_icons: `text-xl active:text-orange cursor-pointer p-3 hover:bg-orange hover:text-white rounded-[80%_60%_90%_60%_/_20%_80%_40%_90%] active:text-red-600`,
   portfolio_btn: `portfolio__btn inline-flex items-center px-3 py-2 text-sm font-medium text-center text-white focus:outline-none active:scale-110 md:text-xs md:p-2`,

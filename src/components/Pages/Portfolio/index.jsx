@@ -8,7 +8,7 @@ const Portfolio = () => {
   const { t } = useTranslation();
 
   return (
-    <section className="overflow-x-hidden" id="portfolio">
+    <section id="portfolio"  className=" h-screen flex items-center justify-center">
       
       <div className="w-[80%] mx-auto mt-20 flex flex-col justify-center">
         <span className="relative flex h-8 mb-20">

@@ -3,37 +3,14 @@ import { BsMenuButton } from "react-icons/bs";
 import { useNavbar } from "../../utils/socials";
 import logo from "../../assets/images/logo.png";
 import { styles } from "../../utils/tailwind_variables";
-// import i18next from "i18next";
 
 const Navbar = () => {
   const { nav_icons } = useNavbar();
   const [openLinks, setOpenLinks] = useState();
-  
+
   const toggleNavbar = () => {
     setOpenLinks(!openLinks);
   };
-
-  // ! language Selection
-  // const SelectLanguage = () => {
-  //   return (
-  //     <select
-  //       className={`${openLinks === true ? "hidden" : "visible"}`}
-  //       defaultValue={localStorage.getItem("locale")}
-  //       onChange={(e) => {
-  //         i18next.changeLanguage(e.target.value);
-  //         localStorage.setItem("locale", e.target.value);
-  //         window.location.reload();
-  //       }}
-  //     >
-  //       <option value="uz">O'zbek</option>
-  //       <option value="en">English</option>
-  //       <option value="ru">Русскый</option>
-  //       <option value="ar">العربية</option>
-  //       <option value="tr">Türkçe</option>
-  //       <option value="kr">한국어</option>
-  //     </select>
-  //   );
-  // };
 
   // ! HiddenLinks
   const HiddenLinks = () => {
@@ -85,8 +62,6 @@ const Navbar = () => {
           {/*//! it will work when button clicks */}
           <HiddenLinks />
         </div>
-
-        {/* <SelectLanguage /> */}
 
         <div className="flex gap-8 text-sm items-center nav__items__wrapper">
           {/* {nav_icons.map(({ href, text }, index) => (

@@ -16,7 +16,7 @@ export const uz = {
     copywriter: "Kopirayter",
     photographer: "Suratkash",
     translator: "Tarjimon",
-    job_desc: `Men veb-saytlar va veb-ilovalarning old qismini yarataman - bu qismi foydalanuvchilar ko'radigan qism. 
+    job_desc: `Men veb-saytlar va veb-ilovalarning Frontend qismini yarataman - bu qismi foydalanuvchilar ko'radigan qism. 
     Men veb-saytlar va ilovalar yarataman va HTML, CSS va JavaScript kabi veb-tillardan bemalol foydalanaman va insonlar tushunadigan kod yozaman`,
   },
   about: {

@@ -6,7 +6,7 @@ import { styles } from "../../../utils/tailwind_variables";
 const Hero = () => {
   const { t } = useTranslation();
   return (
-    <section id="home" className={`w-4/5 mx-auto`}>
+    <section id="home" className={`w-4/5  mx-auto h-screen flex items-center justify-center`}>
       <div className={`p-10 overflow-x-hidden ${styles.flex}`}>
         <div className="mt-10 flex-1">
           <h1 className="text-xl text-kulrang_text">{t("hero.hello")}</h1>

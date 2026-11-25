@@ -15,14 +15,14 @@ const Bio = () => {
   return (
     <div className="flex justify-between flex-wrap about__bio--text-smaller">
       <ul>
-        <li className={`${styles.socials__Ul}`}>
+        <li className={styles.socials__Ul}>
           <FaGifts color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.birthday")}:</label> 06. 04.
             2005
           </span>
         </li>
-        <li className={`${styles.socials__Ul}`}>
+        <li className={styles.socials__Ul}>
           <FaPassport color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.age")}:</label>
@@ -30,15 +30,22 @@ const Bio = () => {
           </span>
         </li>
 
-        <li className={`${styles.socials__Ul}`}>
+        <li className={styles.socials__Ul}>
           <FaSearchLocation color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.address")}:</label>
-            {t("about.bio.fullAddress")}
+            <a
+              href="https://www.google.com/maps?q=41.2430556,69.3663695"
+              className="socials__btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("about.bio.fullAddress")}
+            </a>
           </span>
         </li>
 
-        <li className={`${styles.socials__Ul}`}>
+        <li className={styles.socials__Ul}>
           <PiGameControllerFill color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.interests")}:</label>
@@ -47,7 +54,7 @@ const Bio = () => {
         </li>
       </ul>
       <ul className="mr-5">
-        <li className={`${styles.socials__Ul}`}>
+        <li className={styles.socials__Ul}>
           <FaBookReader color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.study")}:</label>
@@ -58,25 +65,21 @@ const Bio = () => {
           <FaMailBulk color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.mail")}:</label>
-            <button className="bg-none border-none">
-              <a
-                href="mailto:erkinjonovagulxumor@gmail.com"
-                className="socials__btn"
-              >
-                erkinjonovagulxumor@gmail.com
-              </a>
-            </button>
+            <a
+              href="mailto:erkinjonovagulxumor@gmail.com"
+              className="socials__btn"
+            >
+              erkinjonovagulxumor@gmail.com
+            </a>
           </span>
         </li>
-        <li className={`${styles.socials__Ul}`}>
+        <li className={styles.socials__Ul}>
           <FaPhoneAlt color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.phone")}:</label>
-            <button className="bg-none border-none">
-              <a href="tel:+998886737171" className="socials__btn">
-                +998 (88) 673 - 71 - 71
-              </a>
-            </button>
+            <a href="tel:+998911474676" className="socials__btn">
+              +998 (91) 147 - 46 - 76
+            </a>
           </span>
         </li>
       </ul>

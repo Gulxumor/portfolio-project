@@ -23,7 +23,7 @@ const About = () => {
   };
 
   return (
-    <section id="about" className="pt-[10%] w-[80%] mx-auto">
+    <section id="about" className="h-screen w-[80%] mx-auto">
       <div>
         <div className={`flex flex-wrap`}>
           <div className={`mr-20 ml-5 mt-10 about__imageWrapper flex-1`}>

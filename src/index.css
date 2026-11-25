@@ -16,6 +16,7 @@ html {
   scroll-behavior: smooth;
   scroll-behavior: slow;
   /* For Firefox */
+  overflow-x: hidden;
 }
 
 /* ===================== scroll =====================*/

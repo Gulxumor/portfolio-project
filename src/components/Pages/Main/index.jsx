@@ -1,12 +1,20 @@
+import { useEffect } from "react";
 import { styles } from "../../../utils/tailwind_variables";
+import LanguageSwitcher from "../../LanguageSwitcher.js";
 import TextSpan from "./TextSpan.js";
 import ParticlesBg from "./particlesBg.js";
 const gulxumor = "Gulxumor ?".split("");
 const who = "WHO'S".split("");
 
 const Main = () => {
+  useEffect(() => {
+    if (localStorage.getItem("locale")) {
+      localStorage.setItem("locale", "uz");
+    }
+  }, []);
   return (
     <section className="relative bg-white select-none">
+      <LanguageSwitcher />
       <ParticlesBg />
       <div className="w-full h-screen overflow-x-hidden bg-fixed" id="main">
         <div className="m-auto w-fit mt-48">
