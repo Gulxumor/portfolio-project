@@ -6,7 +6,8 @@ import { styles } from "../../../utils/tailwind_variables";
 import { useTranslation } from "react-i18next";
 
 const About = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isArabic = i18n.language === "ar";
   const onButtonClick = () => {
     // using JavaScript method to get PDF file
     fetch(pdf).then((response) => {
@@ -23,9 +24,9 @@ const About = () => {
   };
 
   return (
-    <section id="about" className="h-screen w-[80%] mx-auto">
-      <div>
-        <div className={`flex flex-wrap`}>
+    <section id="about" className="scroll-mt-20" dir={isArabic ? "rtl" : "ltr"}>
+      <div className="h-fit w-[80%] mx-auto">
+        <div className={`flex flex-wrap md:pt-5 lg:pt-0`}>
           <div className={`mr-20 ml-5 mt-10 about__imageWrapper flex-1`}>
             <div className="w-[350px] h-[350px] relative about__image mx-auto">
               <div className="spin-container">
@@ -34,7 +35,7 @@ const About = () => {
                     style={{
                       backgroundImage: `url(${img})`,
                     }}
-                    className={`bg-cover w-[120%] h-[120%] absolute left-[-15%] top-[-10%] `}
+                    className={`bg-cover w-[120%] h-[120%] absolute left-[-15%] top-[-10%]`}
                   ></div>
                 </div>
               </div>
@@ -55,14 +56,12 @@ const About = () => {
           <div className="about__biography mt-32 flex-1">
             <span className="relative flex h-8 w-8 mb-10">
               <span className="animate-pulse absolute inline-flex h-full w-full rounded-full bg-orange opacity-75"></span>
-              <p className="text-4xl ml-3 mt-2 font-medium font-gagalin">
+              <p className="text-4xl ml-3 mt-2 font-medium font-gagalin w-fit">
                 {t("about.biography")}
               </p>
             </span>
 
             <p className="w-[660px] mb-5 text-kulrang_text about__biography--width">
-              {t("hero.hello")} {t("hero.myName")}
-              <span className="text-orange"> {t("fullName")}</span>.
               {t("about.about_job")}
             </p>
 
@@ -70,7 +69,7 @@ const About = () => {
 
             <div className="flex gap-3 flex-wrap">
               <button
-                className={`bg-orange text-white rounded-sm py-2 px-3 active:scale-95 mt-3 hover:opacity-70 max-w-[120px]`}
+                className={`bg-orange text-white rounded-sm py-2 px-3 active:scale-95 mt-3 hover:opacity-70`}
               >
                 <a href="#contact">{t("about.hire")}</a>
               </button>

@@ -8,7 +8,7 @@ module.exports = {
         lightOrange: "#fdba74",
         kulrang: "#f7f7ff",
         kulrang_text: "#7b7b7b",
-        black: "#0b0b13",
+        qora: "#0b0b13",
       },
       fontFamily: {
         mario: ["New Super Mario Font U", "sans-serif"],

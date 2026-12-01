@@ -13,7 +13,7 @@ import {
 const Bio = () => {
   const { t } = useTranslation();
   return (
-    <div className="flex justify-between flex-wrap about__bio--text-smaller">
+    <div className="flex justify-between flex-wrap text-xs md:text-base lg:text-base">
       <ul>
         <li className={styles.socials__Ul}>
           <FaGifts color="orange" className="mr-3" />
@@ -61,15 +61,15 @@ const Bio = () => {
             {t("about.bio.study_place")}
           </span>
         </li>
-        <li className={`${styles.socials__Ul} flex items-center text-[15px]`}>
+        <li className={`${styles.socials__Ul} flex items-center`}>
           <FaMailBulk color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.mail")}:</label>
             <a
-              href="mailto:erkinjonovagulxumor@gmail.com"
+              href="mailto:erkinjonovagulxumor2005@gmail.com"
               className="socials__btn"
             >
-              erkinjonovagulxumor@gmail.com
+              erkinjonovagulxumor2005@gmail.com
             </a>
           </span>
         </li>
@@ -77,8 +77,8 @@ const Bio = () => {
           <FaPhoneAlt color="orange" className="mr-3" />
           <span>
             <label className="mr-3">{t("about.bio.phone")}:</label>
-            <a href="tel:+998911474676" className="socials__btn">
-              +998 (91) 147 - 46 - 76
+            <a href="tel:+998911074676" className="socials__btn">
+              +998 (91) 107 - 46 - 76
             </a>
           </span>
         </li>

@@ -1,4 +1,6 @@
 export const en = {
+  who: "WHO'S",
+  name:"GULXUMOR ?",
   gulxumor: "Gulxumor",
   erkinjonova: "Yoqubova",
   fullName: " Gulxumor Yoqubova",
@@ -21,10 +23,7 @@ export const en = {
   about: {
     frontend_dev: "Front-end Developer",
     biography: "Biography",
-    about_job: ` My job is a Frontend Developer, and I'm very passionate and dedicated to
-              my work. I have been involved in many real projects. I have
-              acquired the skills and knowledge necessary to make projects a
-              success.`,
+    about_job: `Hi! I'm Gulxumor — a Frontend Developer. I build fast, responsive, and user-friendly web applications using React, JavaScript, and Tailwind CSS. Paying attention to every detail, writing clean code, and turning ideas into modern interfaces is my main goal.`,
     download_CV: "Download CV",
     hire: "Hire me",
     bio: {
@@ -69,6 +68,9 @@ export const en = {
     email: "Email",
     msg: "Message",
     submit: "Sent",
+    sending: "Sending...",
+    sent: "Your message has been sent successfully!",
+    error: "An error occurred, please try again!",
   },
   tech: {
     what_i_do: "What I Do ?",

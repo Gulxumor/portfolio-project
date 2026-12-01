@@ -185,10 +185,6 @@ html {
 
   /* ! hero section */
 
-  .hero__mainText--font-smaller {
-    font-size: 50px;
-  }
-
   .hero__img--display-none {
     display: none;
   }
@@ -217,27 +213,7 @@ html {
     font-size: 13px;
   }
 
-  .about__bio--text-smaller {
-    font-size: 13px;
-  }
-
   /* ! skills section */
-
-  .skills--top-5 {
-    top: 0%;
-  }
-
-  .skills__mainText--bottom {
-    margin-bottom: 40px;
-  }
-
-  .skills__card--width {
-    width: 120px;
-  }
-
-  .skills__text--smaller {
-    font-size: 16px;
-  }
 
   .skills__marqueWrapper--py {
     padding: 10px 0;

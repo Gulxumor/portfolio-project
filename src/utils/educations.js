@@ -3,7 +3,6 @@ import { AiFillHtml5, AiOutlineAntDesign } from "react-icons/ai";
 import { TbBrandMantine } from "react-icons/tb";
 import { DiJavascript1 } from "react-icons/di";
 import {
-  SiCanva,
   SiMui,
   SiNetlify,
   SiRedux,
@@ -106,7 +105,7 @@ export const education = [
     link: "https://ant.design",
   },
   {
-    icon: <SiCanva />,
+    icon: <SiNetlify />,
     name: "Canva",
     color: "#3077e1",
     link: "https://Canva.com",

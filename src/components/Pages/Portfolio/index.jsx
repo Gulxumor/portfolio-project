@@ -8,10 +8,9 @@ const Portfolio = () => {
   const { t } = useTranslation();
 
   return (
-    <section id="portfolio"  className=" h-screen flex items-center justify-center">
-      
-      <div className="w-[80%] mx-auto mt-20 flex flex-col justify-center">
-        <span className="relative flex h-8 mb-20">
+    <section id="portfolio" className={`${styles.flex} h-fit scroll-mt-20`}>
+      <div className="w-[80%] mx-auto flex flex-col justify-center">
+        <span className="relative flex h-8 mb-10 md:mb-20">
           <span className="animate-pulse absolute w-8 inline-flex h-full rounded-full bg-orange opacity-75"></span>
           <p className="text-4xl ml-3 mt-1 w-full font-medium font-gagalin">
             {t("portfolio.projects")}

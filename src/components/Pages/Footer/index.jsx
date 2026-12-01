@@ -14,16 +14,16 @@ const Footer = () => {
           {/* {t("footer.rights")} */}
         </span>
         <ul className="justify-center gap-5 flex flex-wrap items-center mt-3 text-sm font-medium text-gray-500 sm:mt-0">
-          {social.map(({ href, icon }, index) => (
+          {social.map((item, index) => (
             <li className={`w-[32px] h-[32px]`} key={index}>
               <a
-                href={`https://${href}`}
+                href={`https://${item.href}`}
                 key={index}
                 target="_blank"
                 rel="noreferrer"
-                className="text-xl text-black hover:text-orange hover:text-2xl md:mr-6 mr-4"
+                className={`${item.color} text-xl hover:text-2xl md:mr-6 mr-4`}
               >
-                {icon}
+                {item.icon}
               </a>
             </li>
           ))}

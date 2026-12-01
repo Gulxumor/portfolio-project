@@ -28,9 +28,9 @@ const FORM_FIELDS = [
 ];
 
 const Forms = () => {
-  const { t } = useTranslation();
+  const { t,i18n } = useTranslation();
   const [status, setStatus] = useState("IDLE"); // IDLE | SUBMITTING | SUCCESS | ERROR
-
+let isArabic = i18n.language==="ar"
   const handleSubmit = async (e) => {
     e.preventDefault(); // Boshqa sahifaga o'tib ketishini to'xtatadi
     setStatus("SUBMITTING");
@@ -63,7 +63,7 @@ const Forms = () => {
   const translatedText = t("contact.get_touch") || "Get in touch"
 
   return (
-    <section>
+    <section dir={isArabic ? "rtl" : "ltr"}>
       <div className="py-4 flex flex-col justify-center sm:py-12 wrap">
         <div className="relative sm:max-w-xl sm:mx-auto">
           <div className={styles.form__square}></div>
@@ -121,19 +121,20 @@ const Forms = () => {
                       className={styles.form__btn}
                     >
                       {status === "SUBMITTING"
-                        ? "Yuborilmoqda..."
+                        ?t('contact.sending')
                         : t("contact.submit")}
                     </button>
                   </div>
     {/* Natija xabari */}
                   {status === "SUCCESS" && (
                     <p className="text-green-600 text-sm font-medium mt-2">
-                      Xabaringiz muvaffaqiyatli yuborildi!
+                      {t("contact.sent")}
                     </p>
                   )}
                   {status === "ERROR" && (
                     <p className="text-red-600 text-sm font-medium mt-2">
-                      Xatolik yuz berdi, qayta urinib ko‘ring.
+                      {t("contact.error")}
+
                     </p>
                   )}
                 </div>

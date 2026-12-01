@@ -50,7 +50,9 @@ const Pages = () => {
         {/* 3. Faqat pastga tushgandagina shart bajarilib ko'rinadi */}
         {isVisible && (
           <a href="#main" className="fixed bottom-6 right-6">
-            <BsFillArrowUpCircleFill className="text-slate-500 w-10 h-10 hover:text-orange" />
+            <BsFillArrowUpCircleFill
+              className={`text-slate-500 w-10 h-10 hover:text-orange md:mb-8 md:p-0`}
+            />
           </a>
         )}
 
