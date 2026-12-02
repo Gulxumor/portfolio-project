@@ -1,5 +1,5 @@
 import { useState } from "react";
-import ReactTyped from "react-typed";
+import {ReactTyped} from "react-typed";
 import { useTranslation } from "react-i18next";
 import { styles } from "../../../utils/tailwind_variables";
 

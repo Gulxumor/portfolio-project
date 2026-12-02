@@ -38,10 +38,10 @@ const ParticlesBg = () => {
     },
     particles: {
       color: {
-        value: "#ff9301",
+        value: "#ea8193",
       },
       links: {
-        color: "#ff9301",
+        color: "#ea8193",
         distance: 150,
         enable: true,
         opacity: 0.5,

@@ -4,8 +4,8 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        orange: "#ff9301",
-        lightOrange: "#fdba74",
+        orange: "#ea8193",
+        lightOrange: "#ffc0cb",
         kulrang: "#f7f7ff",
         kulrang_text: "#7b7b7b",
         qora: "#0b0b13",
